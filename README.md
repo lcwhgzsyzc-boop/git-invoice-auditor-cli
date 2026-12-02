@@ -9,7 +9,7 @@ you actually do this week?" in one click.
 
 > **Need the Pro edition?** Multi-client rate cards, branded invoice
 > Markdown/PDF, and a batch billing dashboard →
-> [Get Git Invoice Auditor Pro](https://github.com/lcwhgzsyzc-boop/git-invoice-auditor-cli/releases).
+> [Get Git Invoice Auditor Pro](https://3275766967876.gumroad.com/l/ecfoqv).
 
 ## Why this exists
 
