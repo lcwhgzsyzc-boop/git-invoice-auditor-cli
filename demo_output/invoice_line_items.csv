@@ -1,0 +1,2 @@
+session_id,client,start,end,label,commits,hours,rate,amount,currency
+S001,Acme Client,2026-11-24T09:00:00,2026-11-24T12:35:00,Feature,10,3.58,85.0,304.3,USD
